@@ -1,51 +1,7 @@
-/*  Neko++ Sample Program
-    Written by Burhan Anwar for CC Project
-    This example shows loops, conditionals, functions, and custom operators.
-*/
+nya main() {
+    paw x = 10;
+    paw y = 20;
+    paw z = x + y;
 
-nya main() 
-{
-    paw i = 0;
-    paw total = 0;
-    paw value = 12.5;
-    fur name = "NekoUser";
-
-    nyan("Hello, " + name);
-
-    purr (i < 5) 
-    {
-        nyan("Loop iteration:");
-        nyan(i);
-        i++;
-        paw @salary= 100;
-    }
-
-    nyaif (value > 10) 
-    {
-        nyan("Big value!");
-    } 
-    nyalse 
-    {
-        nyan("Small value!");
-    }
-
-
-    charm add(paw a, paw b) 
-    {
-        paw result = a + b;
-        returnmeow result;
-    }
-
-    paw sum = add(5, 7);
-    nyan("Sum is:");
-    nyan(sum);
-
-    fur ch = 'c';
-    nyan(ch);
-
-    paw x := 100;
-
-    x -> y :: z;
-
-    nap;
-}
+    nyan(z);
+} nap;
